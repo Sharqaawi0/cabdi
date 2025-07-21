@@ -1,0 +1,106 @@
+
+    /* stylecde.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background-image: url(/image/a35ea024-e9d3-47d8-bd30-8da0e3782f58.jpeg);
+    background-size: cover;
+    background-position: center
+}
+.container .logo {
+    width: 50px;
+}
+.container .container-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items:right;
+    margin: 0 10px;
+    color: white;
+}
+.container .container-flex .lists {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    font-size: large;
+    font-weight: 300;
+    
+}
+.container .container-flex .lists li:hover {
+    border-bottom: 1px solid white ;
+
+}
+.btn1 { 
+    border: none;
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+.btn1:hover {
+    background-color: gray;
+    color:white;
+}
+.btn2 { 
+    border: none;
+    border-radius: 10px;
+    padding: 10px 30px;
+}
+.btn2:hover {
+    background-color: gray;
+    color:white;
+}
+.hero {
+color: white;
+    margin: 10%;
+}
+.btn3 { 
+    border: none;
+    border-radius: 10px;
+    padding: 10px 50px;
+    margin-top: 6px;
+}
+.btn3:hover {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 50px;
+    margin-top: 6px;
+    background-color: gray;
+    color:white; 
+}
+.waiter .waiter-sawir { 
+    width: 400px;
+    border-radius: 20px;
+}
+.waiter { 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+.waiter .waiter-flex {
+    width: 400px;
+
+}
+.btn4 {
+
+   border: none;
+    border-radius: 10px;
+    padding: 10px 50px;
+    margin-top: 6px; 
+}
+.btn4:hover {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 50px;
+    margin-top: 6px;
+    background-color: gray;
+    color:white; 
+}
+
+
+    
+
