@@ -1,0 +1,5 @@
+Flask
+APScheduler
+google-api-python-client
+whatsapp-web-python
+SQLAlchemy
